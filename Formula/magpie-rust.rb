@@ -1,28 +1,28 @@
 class MagpieRust < Formula
   desc "Pure-Rust safety gateway for API-key AI coding agents"
   homepage "https://github.com/wnzai/magpie-rust"
-  version "0.14.12"
+  version "0.14.13"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/wnzai/magpie-rust/releases/download/v0.14.12/magpie-rust-macos-arm64.tar.gz"
-      sha256 "52a60bcf5facd948e7c604c7b57f44907a2ab2c3adf4129a1e4b01401b7829f4"
+      url "https://github.com/wnzai/magpie-rust/releases/download/v0.14.13/magpie-rust-macos-arm64.tar.gz"
+      sha256 "9f868ab77498f633dee667fbefad6c7848a9db767ae0b259a658c9a144fd410c"
     end
     on_intel do
-      url "https://github.com/wnzai/magpie-rust/releases/download/v0.14.12/magpie-rust-macos-x86_64.tar.gz"
-      sha256 "5ac049333cf035996430ac5f8ab8103377dd83172f36ae8e1f2d604495875e13"
+      url "https://github.com/wnzai/magpie-rust/releases/download/v0.14.13/magpie-rust-macos-x86_64.tar.gz"
+      sha256 "ba0d1229b86db1b3cfa225b71187ead30c5a6f6c5b6fe6627b2cd4f1c8822b61"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wnzai/magpie-rust/releases/download/v0.14.12/magpie-rust-linux-arm64.tar.gz"
-      sha256 "8a82cbde8c0b73f3a8098c61d352d1595dc749a1eea031b03c58dcfccfad9f0c"
+      url "https://github.com/wnzai/magpie-rust/releases/download/v0.14.13/magpie-rust-linux-arm64.tar.gz"
+      sha256 "9e923c1addbecc6639ca4bc6f2107d959ac08d045964c36b7ce38989c956936b"
     end
     on_intel do
-      url "https://github.com/wnzai/magpie-rust/releases/download/v0.14.12/magpie-rust-linux-x86_64.tar.gz"
-      sha256 "4851f5313179ccdc30fc4b880f719458a9cf1802bd9b9a1ecd290202e87ce3e2"
+      url "https://github.com/wnzai/magpie-rust/releases/download/v0.14.13/magpie-rust-linux-x86_64.tar.gz"
+      sha256 "29d3ec43c6bd46b7ff333b8c16e7674b6a1bd5e7f68f128694c40f79756176d4"
     end
   end
 
